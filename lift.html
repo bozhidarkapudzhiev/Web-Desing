@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html>
+ <head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/body.css">
+    <link rel="stylesheet" href="CSS/text-body.css">
+    <link rel="stylesheet" href="CSS/search.css">
+    <link rel="stylesheet" href="CSS/login.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.3/css/all.css" integrity="sha384-SZXxX4whJ79/gErwcOYf+zWLeJdY/qpuqC4cAa9rOGUstPomtqpuNWT9wdPEn2fk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+     <style>
+         body{
+             background-image: url(image-wappers/mountain-wapper.jpg);
+             background-repeat: no-repeat;
+             background-attachment: fixed;
+             width: 100%;
+  
+         }
+     </style>
+ </head>
+ <body>
+    <div class="navigation-bar" > 
+        <a href="index.html">
+            <img id="img-logo" src="logo.png.png"  style="width: auto; " height="70dp">
+       </a>  
+      <div class="navbar-main">
+        <div class="top-navbar-main-container">
+            <div class="navigation-icon-bar">
+              <ul id="menu-icon" >
+          <li> 
+               <a class="nav-bar" href="ticket.html" id="text">
+                   <i class="fas fa-ticket-alt"  style="rotate: -20deg;"></i>
+               </a>
+         </ul>
+         <ul id="menu-icon" >
+           <li> 
+                <a class="nav-bar" href="weather.html" id="text">
+                   <i class="fas fa-cloud-sun"></i>
+                </a>
+          </ul>
+          <ul id="menu-icon" >
+           <li>
+                <a class="nav-bar" href="lift.html" id="text">
+                   <i class="fas fa-snowboarding"></i>
+                </a>
+            </li>
+        </ul>            
+        <ul id="menu-icon" >
+            <li> 
+                <a class="nav-bar" href="webCam.html" id="text">
+                   <i class="fas fa-video"></i>
+                </a>
+          </ul>  
+         
+      </div>
+              
+          
+                     
+            <div class="social">
+                <ul class="social-icon">
+                     <div class="line-vertical1"></div>
+                    <ul id="menu-icon" >
+                   <li > 
+                    <a class="nav-bar" href="webCam.html" id="text">
+                       <i class="fab fa-facebook-f"></i>
+                    </a>
+                </li>
+            </ul>
+            
+            <ul id="menu-icon" >
+                <li > 
+                 <a class="nav-bar" href="webCam.html" id="text">
+                    <i class="fab fa-youtube"></i>
+                 </a>
+             </li>
+         </ul>
+            
+         <ul id="menu-icon" >
+            <li > 
+             <a class="nav-bar" href="webCam.html" id="text">
+                 <i class="fab fa-instagram"></i>
+             </a>
+         </li>
+     </ul>
+     
+            
+              
+            <div class="line-vertical1"></div>
+             
+            <ul id="menu-icon" >
+                <div class="search"id="icon-h" >
+                    <i class="search-icon fas fa-search " id="search-icon-mini" ></i>
+                    <div class="search-screen">
+                        <div class="screen-activ-box">
+                            <div class="login-singup">
+                                <p id="txt-box">ENTER YOUR SEARCH TERM</p>
+                            </div>
+                               <i class="close-icon-search fas fa-times"></i>
+                               <div class="input">
+                                    <div class="search-content">
+                                     <input type="text" class="search-box" placeholder="Search...">
+                                         <hr id="line-search-box">
+                                     <i class="search-icon-input fas fa-search" ></i>
+              
+                                             
+                               </div>
+                                 <div class="btn-search">
+                            <button id="btn-search">
+                                START SEARCH
+                            </button>
+                        </div>
+                               </div>
+                              
+                      
+                        </div>
+                     
+                    </div>
+                </div>
+              
+
+             </ul>
+                </ul>
+             <div class="line-vertical3"></div>
+
+             <ul id="menu-icon">
+                <div class="profile"id="icon-h" >
+                    <i class="user-icon far fa-user" ></i>
+                    <div class="profile-screen">
+                        <div class="screen-active-profile">
+                           
+                            <div class="login-singup">
+                                <div class="wrapper">
+                                    <i class="close-icon-profile fas fa-times"></i>
+                                    <div class="title-text">
+                                       <div class="title login">
+                                          Login Form
+                                       </div>
+                                       <div class="title signup">
+                                          Signup Form
+                                       </div>
+                                    </div>
+                                    <div class="form-container">
+                                       <div class="slide-controls">
+                                          <input type="radio" name="slide" id="login" checked>
+                                          <input type="radio" name="slide" id="signup">
+                                          <label for="login" class="slide login">Login</label>
+                                          <label for="signup" class="slide signup">Signup</label>
+                                          <div class="slider-tab"></div>
+                                       </div>
+                                       <div class="form-inner">
+                                          <form action="#" class="login">
+                                             <div class="field">
+                                                <input type="text" placeholder="Email Address" required>
+                                             </div>
+                                             <div class="field">
+                                                <input type="password" placeholder="Password" required>
+                                             </div>
+
+                                             <div class="pass-link">
+                                                <a href="#">Forgot password?</a>
+                                             </div>
+
+                                             <div class="social-connection" style="display: flex;">
+                                               
+                                                     <button id="facebook-connection-btn" class="social-link">
+                                                        <i class="fa fa-facebook"></i>
+                                                     </button>
+                                                                                              
+                                                     <button id="google-connection-btn" class="social-link"><a href="www.google.com"></a>
+                                                        <i class="fa fa-google"></i>
+                                                     </button>
+                                                  
+                                             </div>
+                                             <div class="field btn">
+                                                <div class="btn-layer"></div>
+                                                <input type="submit" value="Login">
+                                             </div>
+                                             <div class="signup-link">
+                                                Not a member? <a href="">Signup now</a>
+                                             </div>
+                                          </form>
+                                          <form action="#" class="signup">
+                                             <div class="field">
+                                                <input type="text" placeholder="Email Address" required>
+                                             </div>
+                                             <div class="field">
+                                                <input type="password" placeholder="Password" required>
+                                             </div>
+                                             <div class="field">
+                                                <input type="password" placeholder="Confirm password" required>
+                                             </div>
+                                             <div class="field btn">
+                                                <div class="btn-layer"></div>
+                                                <input type="submit" value="Signup">
+                                             </div>
+                                          </form>
+                                       </div>
+                                    </div>
+                                 </div>
+                            </div>
+                         </div>
+                        
+                      
+                        </div>
+                     
+                    </div>
+             </ul>
+
+
+                 <div class="select">
+                    <ul >
+                    <li id="select">
+                        <a class="region" href="region.html">Region</a>
+                    </li>
+                    <div class="line-vertical2"></div>
+                    <li id="select" >
+                        <div class="dropdown" >
+                            <button class="dropbtn">Language
+                                <i class="fas fa-angle-down"></i>
+                          
+                            <div class="dropdown-content" id="myDropdown">
+                              <a href="#">English</a>
+                           
+                              <a href="#">Deutsch</a>
+                              <a href="#">Italiano</a>
+                              <a href="#">Français </a>
+                              <a href="#">Русский </a>
+                              <a href="#">Български</a>
+                         </div>
+                          </button>
+                          </div>
+                    </li>
+             </div>
+            </div>       
+       </div>
+            
+            <div class="navbar-main-conteiner">
+                  <ul class="top-navigation-menu-bar">
+             <li>
+                 <a class="nav-bar-item-home" href="summer.html" id="btn"> SUMMER WORLD
+                     <span  class="sr-only" style="line-height: 15px;"></span>
+                    
+                 </a>
+                
+             </li>
+         <li>
+                <a class="nav-bar-item-news" href="winter.html" id="text">WINTER WORLD</a>
+         </li>
+         <li>
+              <a class="nav-bar-item-contact" href="family.html" id="text">FAMILY WORLD</a>
+         </li>
+         <li>
+             <a class="nav-bar-item-about" href="culinary.html" id="text">CULINARY WORLD</a>
+         </li> 
+         <li>
+            <a class="nav-bar-item-about" href="services.html" id="text">SERVICES</a>
+            </li>
+            <li>
+                <a class="accommodation-find" href="accommodation-find.html" id="text">ACCOMMODATION FIND</a>
+            </li>
+        </ul>  
+             </div>  
+       </div>
+      
+     <div class="img-end">
+           <img src="nassfel-logo.jpg" id="img-logo1">
+     </div>
+        
+     
+       </div>
+       <div class="summer-world">
+      <ul class=" summer-world">
+          <li>
+              <a class="summer" href="summer.html">
+                   <p id="text-summer">SUMMER WORLD</p>
+              </a>
+            
+          </li>
+                      <ul class="summer-nav-bar">
+                        <li>
+                            <a class="summer-bar" href="hike-world.html" id="text">HIKE WORLD</a>
+                        </li>
+                        <li>
+                            <a class="summer-bar" href="bike-world.html" id="text">BIKE WORLD</a>
+                        </li>
+                       
+                        <li>
+                            <a class="summer-bar" href="like-world.html" id="text">WORLD OF LAKES</a>
+                        </li>
+                       
+                        <li>
+                          <a class="summer-bar" href="outdoor-world.html" id="text">OUTDOOR & RELAX WORLD</a>
+                        </li>
+
+                        <li>
+                          <a class="summer-bar" href="famili-world.html" id="text">FAMILY WORLD</a>
+                        </li>
+                        </ul>
+                        <li>
+                            <a class="ticket" style="margin-left: 11.5rem;" href="summer.html">
+                                <p id="ticket">TICKET</p>
+                           </a>
+                         
+                          
+                        </li>
+                        
+        </ul>
+        </ul>
+
+    </div>
+
+    <div class="summer-body">     
+    
+        <div class="summer-body-info">
+        
+        <div id="grande"> </div>  
+          <ul class="top-navigation-bar-info">
+    
+               <ul class="text-summer-info">
+                <h1 id="summer-world">SUMMER WORLD</h1>
+                <h3 id="summer-world-txt" >Surpising.Different.Sun-kissed.</h3>
+            </ul>
+          <ul class="nav-bar-summer-icon">
+              <div class="button-top-nav-bar" >
+    
+                   <button class="button" onclick="weather()" style="margin-top: 1rem;">
+                  <li id="icon">
+                        <i class="bi bi-cloud-sun" id="button-icon"></i> 
+                <p id="text-button" >WEATHER</p>
+                <div class="today" id="current-temp">
+                   
+             
+             
+              </div>
+      
+                  </li>
+                  
+         </button>
+    
+         <button class="button" onclick="lift()">
+            <li id="icon">
+                  <img src="icon/pngwing.com.png" id="button-icon" style="height: 67px;
+                  margin-top: 0.7rem;
+                  margin-left: 0rem;
+                  width: 5rem;">
+            <p id="text-button">LIFT</p>
+            </li>
+     </button>
+     <button class="button" onclick="webcam()">
+        <li id="icon">
+               <i class="fas fa-video"id="button-icon" style="margin-top: 1rem;
+               margin-left: 0.5rem;"></i>   
+     </i>  
+      <p id="text-button" >WEBCAM</p>
+       </li>
+      
+    </button>
+    <button class="button">
+        <li id="icon" style="margin-top: 0.3rem;">
+              <i class="bi bi-credit-card-fill" id="button-icon" "></i> 
+        <p id="text-button">CARD</p>
+        </li>
+       
+    </button>
+    
+    <!--
+        <div class="date-container" onload="getWeatherData()">
+    
+    </div>
+    
+    <div class="future-forecast">
+    <div class="today" id="current-temp">
+        
+    </div>
+    
+    <div class="day-info">
+      
+        
+                    
+        <div class="temp" onload="getWeatherData()"> 35.6&#176; C</div>
+    </div>
+    
+    
+    </div>
+      
+    -->
+    
+          </ul>
+    
+         
+    
+          </ul> 
+      
+     
+    
+            <ul class="info-summer">
+            <li>
+                <p id="sum-world">
+                    SUMMER WORLD
+                </p>
+            </li>
+            <li>
+                <p id="p-sum-world">
+                    DIVERSE. SUMMER. FUN.
+                </p>
+            </li>
+          
+            </ul>
+           <div class="information-summer">
+               <p id="text-information-summer">
+                 <strong id="text-summer">Mountains. Lakes. Elation.</strong>  That’s what you’ll feel and experience on every summer day in the <a class="links" href =summer.html>World of Mountains & Lakes. </a> Action and relaxation, pleasure and fun with your family –  all in a stunningly beautiful setting. Sommer holiday guests of all  <br>
+                     ages can look forward to a variety of surprising adventures in the Summer World.   
+                
+    
+    <br/>
+    <br> 
+     <a class="links" href="hike-world.html"> Hiking </a> or <a class="links" href="bike-world.html">biking</a> , <a class="links" href="climbing.html"> climbing </a> or <a class="links" href=plaing.html> playing golf</a> , exploring the mountains with your family or jumping into a <a class="links" href="like-world.html">lake </a> together: Summer in the Nassfeld-Pressegger See region is diverse and full of wow-moments. An added bonus for unforgettable holiday experiences: the +CARD holiday. Get to know the region in all its facets, and you’ll see: Summer holidays on the sunny side of the Alps are bound to be great!
+            </p>
+       
+       </div>
+    
+        <div class="summer-cards">
+        
+        <div class="column1" >
+         <ul class="column1">
+            <div class="img-cards">
+                <a href="hike-world.html"> 
+                    <li>
+                        <img
+                        src="image-wappers/Zollnersee-cDaniel-Gollner-scaled.jpg"; id="image">
+                        <li id="txt-image1" style="margin-left: 8rem;">HIKE WORLD</li>
+                    </li>
+                </a>    
+            </div>
+             
+            <div class="img-cards">
+               <a href="bike-world.html"> 
+                <li>
+                    <img  src="image-wappers/mountain-wapper-bike.jpg"; id="image">
+                    <li id="txt-image1">BIKE WORLD</li>
+                </li>
+               </a>   
+           </div>
+    
+           <div class="img-cards">
+            <a href="like-world.html"> 
+                <li>
+                    <img src="image-wappers/lake.wallpaper.jpg" id="image">
+                <li id="txt-image1">WORLD OF LAKES</li>
+            </li>
+            </a>
+      </div>
+     </ul>
+     </ul>
+    </div>
+       
+        <div class="img-cards">
+           <ul class="column2"> 
+            <div class="img-cards">
+               <a href="family.html"> 
+                      <li >
+                     <img   src="image-wappers/family-pool.jpeg"  id="image">
+                    <li id="txt-image1">FAMILY WORLD</li>
+                    </li>
+                 
+               </a>
+             
+            </div>
+            <div class="img-cards">
+            <a href="outdoor-world.html">
+                 <li >
+                    <img  src="image-wappers/MAIN_mihtiander_iStock_59761448_LARGE-2-848x477.jpg"   id="image">
+                    <li id="txt-image2" ">OUTDOOR & RELAX WORLD</li>
+                </li>
+                
+            </a>    
+      </div>
+           <div class="img-cards">
+               <a  href="culinary.html"> 
+                     <li>
+                   <img src="image-wappers/family-eating.webp"  id="image" >
+                <li id="txt-image2"">CULINARY WORLD</li>
+                </li>
+               </a>
+           </div>
+       </div>
+    
+              
+           </ul>
+              
+            </ul>
+            </div>
+            
+        </ul>
+        </ul>
+          <div class="hike-world-summer">
+            <div class="hike-world-body">
+                <ul class="paragraphs">
+                    <li id="paragraph1">WIDE. OPEN. SPACES.</li>
+                    <li id="paragraph2">HIKE WORLD</li>
+                </ul>
+                <ul class="paragraph-info-hike-world">
+                    <li id="paragraph-info-hike-wolrd-P1">
+                         
+                    <p>
+                        Step by step towards infinite holiday joy: In the World of Mountains & Lakes, every holiday guest can find their favourite hiking trail. Between mountains and lakes in Austria and Italy, your hiking holidays will become a truly special experience.
+                    </p>
+                    <p >
+                        <i class="fas fa-chevron-right" id="ic"></i>
+                        At the peak of joy: There are many ways to discover and enjoy the mountains of the Summer World – even besides athletic summit conquests.
+                    </p>
+                    <p> 
+                        <i class="fas fa-chevron-right" id="ic"></i>  
+                        Walking on sunshine: On the many pleasure-filled hikes, you’ll also be savouring regional delicacies and taking in the beautiful scenery – for instance, during a visit to the rustic Alpine huts and pastures.</p>
+                    </li>
+                    <li id="paragraph-info-hike-wolrd-P2">
+                        <p>
+                            <i class="fas fa-chevron-right" id="ic"></i> 
+                            Infinite freedom: On various cross-border routes, you can hike all the way to “Val Canale” on a multi-stage tour. 
+                        </p>
+                        <p>
+                            <i class="fas fa-chevron-right" id="ic"></i> 
+                             Reaching for the stars: On the Carnic Milky Way, hikers get to explore a variety of special star constellations.
+                        </p>
+                       
+                    </li>
+                
+                </ul>
+            </div>
+        </div>
+    
+        <div class="summer-cards">
+        
+            <div class="column1" >
+             <ul class="column1">
+                <div class="img-cards">
+                    <a href="hike-world.html"> 
+                        <li>
+                            <img
+                            src="image-wappers/Zollnersee-cDaniel-Gollner-scaled.jpg"; id="image">
+                            <li id="txt-image1" style="margin-left: 8rem;">HIKE WORLD</li>
+                        </li>
+                    </a>    
+                </div>
+                 
+                <div class="img-cards">
+                   <a href="bike-world.html"> 
+                    <li>
+                        <img  src="image-wappers/mountain-wapper-bike.jpg"; id="image">
+                        <li id="txt-image1">BIKE WORLD</li>
+                    </li>
+                   </a>   
+               </div>
+        
+               <div class="img-cards">
+                <a href="like-world.html"> 
+                    <li>
+                        <img src="image-wappers/lake.wallpaper.jpg" id="image">
+                    <li id="txt-image1">WORLD OF LAKES</li>
+                </li>
+                </a>
+          </div>
+         </ul>
+         </ul>
+        </div>
+           
+            <div class="img-cards">
+               <ul class="column2"> 
+                <div class="img-cards">
+                   <a href="family.html"> 
+                          <li >
+                         <img   src="image-wappers/family-pool.jpeg"  id="image">
+                        <li id="txt-image1">FAMILY WORLD</li>
+                        </li>
+                     
+                   </a>
+                 
+                </div>
+                <div class="img-cards">
+                <a href="outdoor-world.html">
+                     <li >
+                        <img  src="image-wappers/MAIN_mihtiander_iStock_59761448_LARGE-2-848x477.jpg"   id="image">
+                        <li id="txt-image2" ">OUTDOOR & RELAX WORLD</li>
+                    </li>
+                    
+                </a>    
+          </div>
+               <div class="img-cards">
+                   <a  href="culinary.html"> 
+                         <li>
+                       <img src="image-wappers/family-eating.webp"  id="image" >
+                    <li id="txt-image2"">CULINARY WORLD</li>
+                    </li>
+                   </a>
+               </div>
+           </div>
+        
+                  
+               </ul>
+                  
+                </ul>
+                </div>
+           </ul>
+              
+            </ul>
+            </div>
+            
+        </ul>
+        </div>
+</body>
+</html>
